@@ -5,7 +5,7 @@
     "": {
       "name": "tka-docs",
       "dependencies": {
-        "@spechtlabs/docs-kit": "github:SpechtLabs/docs-kit#v0.1.1",
+        "@spechtlabs/docs-kit": "github:SpechtLabs/docs-kit#v0.1.2",
         "@vue/component-compiler-utils": "^3.3.0",
         "lru-cache": "^11.5.4",
         "markdown-it-emoji": "^3.1.0",
@@ -238,7 +238,7 @@
 
     "@shikijs/vscode-textmate": ["@shikijs/vscode-textmate@10.1.0", "", {}, "sha512-cVBuhDQjBZaNMTwBquYfPydrUP+E3hE6oYGasx8h6ZrODIM7/r+gxLDXdd66oszbrggZHEntdE6j+5gYIVyMWQ=="],
 
-    "@spechtlabs/docs-kit": ["@spechtlabs/docs-kit@github:SpechtLabs/docs-kit#d09ca16", { "dependencies": { "asciinema-player": "^3.17.0", "markdown-it-container": "^4.0.0", "swagger-ui-dist": "^5.33.1" }, "peerDependencies": { "vue": "^3.5.43", "vuepress": ">=2.0.0-rc.31", "vuepress-theme-plume": ">=1.0.0-rc.213" } }, "SpechtLabs-docs-kit-d09ca16", "sha512-NXJImNAcOdXkA79I9FWh1DTnMGqC6GO9C5zwV1/RgMfPUuoS0XCWRBJ/H6zke6HaLS1cpvS6d4+QiaCY3OXFpQ=="],
+    "@spechtlabs/docs-kit": ["@spechtlabs/docs-kit@github:SpechtLabs/docs-kit#7a44e40", { "dependencies": { "asciinema-player": "^3.19.0", "markdown-it-container": "^4.0.0", "swagger-ui-dist": "^5.36.0" }, "peerDependencies": { "vue": "^3.5.46", "vuepress": ">=2.0.0-rc.33", "vuepress-theme-plume": ">=1.0.0-rc.220" } }, "SpechtLabs-docs-kit-7a44e40", "sha512-FcS4qzZjvNGlkw6ccUKsxEuW/5QB0+D0Dsl7yIWaehH1v6b4v21NKXWNtGp5s7vjSDe7xvh3kM/+k+XCdRSUzw=="],
 
     "@types/d3": ["@types/d3@7.4.3", "", { "dependencies": { "@types/d3-array": "*", "@types/d3-axis": "*", "@types/d3-brush": "*", "@types/d3-chord": "*", "@types/d3-color": "*", "@types/d3-contour": "*", "@types/d3-delaunay": "*", "@types/d3-dispatch": "*", "@types/d3-drag": "*", "@types/d3-dsv": "*", "@types/d3-ease": "*", "@types/d3-fetch": "*", "@types/d3-force": "*", "@types/d3-format": "*", "@types/d3-geo": "*", "@types/d3-hierarchy": "*", "@types/d3-interpolate": "*", "@types/d3-path": "*", "@types/d3-polygon": "*", "@types/d3-quadtree": "*", "@types/d3-random": "*", "@types/d3-scale": "*", "@types/d3-scale-chromatic": "*", "@types/d3-selection": "*", "@types/d3-shape": "*", "@types/d3-time": "*", "@types/d3-time-format": "*", "@types/d3-timer": "*", "@types/d3-transition": "*", "@types/d3-zoom": "*" } }, "sha512-lZXZ9ckh5R8uiFVt8ogUNf+pIrK4EsWrx2Np75WvF/eTpJ0FMHNhjXk8CKEx/+gpHbNQyJWehbFaTvqmHWB3ww=="],
 
