@@ -33,7 +33,7 @@
     "http-server": "^14.1.1",
     "sass-embedded": "^1.108.2",
     "typescript": "^6.0.3",
-    "vue": "^3.5.46",
+    "vue": "^3.5.47",
     "vuepress": "2.0.0-rc.33",
     "vuepress-theme-plume": "1.0.0-rc.220"
   },
@@ -42,11 +42,11 @@
     "@vue/component-compiler-utils": "^3.3.0",
     "lru-cache": "^11.5.4",
     "markdown-it-emoji": "^3.1.0",
-    "mermaid": "^12.4.0",
+    "mermaid": "^12.4.1",
     "vue-template-compiler": "^2.7.16"
   },
   "optionalDependencies": {
-    "@rollup/rollup-linux-x64-gnu": "^4.69.1",
+    "@rollup/rollup-linux-x64-gnu": "^4.69.3",
     "sass-embedded-linux-x64": "latest"
   },
   "scripts": {
