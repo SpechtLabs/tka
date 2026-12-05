@@ -1,5 +1,25 @@
 # Changelog
 
+## [0.3.2](https://github.com/SpechtLabs/tka/compare/v0.3.1...v0.3.2) (2026-12-05)
+
+
+### Bug Fixes
+
+* **deps:** update go modules ([#564](https://github.com/SpechtLabs/tka/issues/564)) ([fa0ce29](https://github.com/SpechtLabs/tka/commit/fa0ce2949f2c1e74f52617bf8d02cf4d391be84f))
+* **deps:** update go modules ([#571](https://github.com/SpechtLabs/tka/issues/571)) ([c5fb2da](https://github.com/SpechtLabs/tka/commit/c5fb2da690cac7d5b51d2b8e1ca4b2cef3f2ff7e))
+* **deps:** update go modules ([#630](https://github.com/SpechtLabs/tka/issues/630)) ([97f1141](https://github.com/SpechtLabs/tka/commit/97f1141b3244a9f93ca06df85eeed76372018aca))
+* **deps:** update go modules to v0.37.2 ([#530](https://github.com/SpechtLabs/tka/issues/530)) ([db1262d](https://github.com/SpechtLabs/tka/commit/db1262dd6287b53ed31a6c3645ecb5ba08dbb941))
+* **deps:** update go modules to v0.37.3 ([#621](https://github.com/SpechtLabs/tka/issues/621)) ([737d7f1](https://github.com/SpechtLabs/tka/commit/737d7f12c519389f1d216c759dd269b533f46c64))
+* **deps:** update module github.com/gin-contrib/zap to v1.1.10 ([#538](https://github.com/SpechtLabs/tka/issues/538)) ([b09589f](https://github.com/SpechtLabs/tka/commit/b09589f7540a41a2467fb5ca1d15306d67f3305b))
+* **deps:** update module github.com/spf13/pflag to v1.1.0 ([#557](https://github.com/SpechtLabs/tka/issues/557)) ([47a3e47](https://github.com/SpechtLabs/tka/commit/47a3e47d339047c6ec4cb578a0c51933a5c4f6c6))
+* **deps:** update module sigs.k8s.io/controller-runtime to v0.25.3 ([#596](https://github.com/SpechtLabs/tka/issues/596)) ([ccfc1fb](https://github.com/SpechtLabs/tka/commit/ccfc1fbb8a86b7103105919e4034f95ecba7281e))
+* **deps:** update module tailscale.com to v1.104.2 ([#507](https://github.com/SpechtLabs/tka/issues/507)) ([b0784fd](https://github.com/SpechtLabs/tka/commit/b0784fd38f3be1ab1c16c0a279d2a4f2c5fab408))
+* **deps:** update module tailscale.com to v1.104.4 ([#526](https://github.com/SpechtLabs/tka/issues/526)) ([f13fff7](https://github.com/SpechtLabs/tka/commit/f13fff781c1925efdcb0d1605ab9e25561236ce3))
+* **deps:** update module tailscale.com to v1.104.5 ([#547](https://github.com/SpechtLabs/tka/issues/547)) ([8534f98](https://github.com/SpechtLabs/tka/commit/8534f9805704968af4c8299648da9ccbfa69901a))
+* **deps:** update module tailscale.com to v1.104.6 ([#579](https://github.com/SpechtLabs/tka/issues/579)) ([76fd803](https://github.com/SpechtLabs/tka/commit/76fd8036d314346bbc4c231dc08b3242c1c8afc1))
+* **deps:** update module tailscale.com to v1.104.7 ([#589](https://github.com/SpechtLabs/tka/issues/589)) ([61cec44](https://github.com/SpechtLabs/tka/commit/61cec441cd1b2bcd02a4fc4b28aead2caa0b54fb))
+* **deps:** update module tailscale.com to v1.106.1 ([#612](https://github.com/SpechtLabs/tka/issues/612)) ([e680ed8](https://github.com/SpechtLabs/tka/commit/e680ed8d5a984e90ef00eb7d1faedd74384526c7))
+
 ## [0.3.1](https://github.com/SpechtLabs/tka/compare/v0.3.0...v0.3.1) (2026-10-12)
 
 
