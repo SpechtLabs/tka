@@ -27,7 +27,7 @@ shellcheck = "0.12.0"
 
 # Release tooling. cosign signs the checksums and the container images
 # GoReleaser publishes.
-goreleaser = "2.20.4"
+goreleaser = "2.20.5"
 cosign = "3.1.6"
 # Rewrites the image tags in a copy of .goreleaser.yaml for the main image (see
 # the image-main task).
