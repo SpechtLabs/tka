@@ -31,7 +31,7 @@
   "devDependencies": {
     "@vuepress/bundler-vite": "2.0.0-rc.33",
     "http-server": "^14.1.1",
-    "sass-embedded": "^1.108.2",
+    "sass-embedded": "^1.109.0",
     "typescript": "^6.0.3",
     "vue": "^3.5.47",
     "vuepress": "2.0.0-rc.33",
@@ -46,7 +46,7 @@
     "vue-template-compiler": "^2.7.16"
   },
   "optionalDependencies": {
-    "@rollup/rollup-linux-x64-gnu": "^4.70.0",
+    "@rollup/rollup-linux-x64-gnu": "^4.70.1",
     "sass-embedded-linux-x64": "latest"
   },
   "scripts": {
