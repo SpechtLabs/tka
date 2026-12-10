@@ -50,7 +50,7 @@ kubectl = "1.37.4"
 # is the same version the docs workflow runs. markdownlint-cli2 is an npm
 # package, which mise installs with node.
 bun = "1.4.5"
-node = "24.23.0"
+node = "24.24.0"
 markdownlint-cli2 = "0.24.2"
 [tasks.build]
 description = "Build the tka CLI and the server into bin/"
