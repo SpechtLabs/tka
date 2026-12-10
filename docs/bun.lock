@@ -7,7 +7,7 @@
       "dependencies": {
         "@spechtlabs/docs-kit": "github:SpechtLabs/docs-kit#v0.1.2",
         "@vue/component-compiler-utils": "^3.3.0",
-        "lru-cache": "^11.5.4",
+        "lru-cache": "^11.6.0",
         "markdown-it-emoji": "^3.1.0",
         "mermaid": "^12.4.1",
         "vue-template-compiler": "^2.7.16",
@@ -22,7 +22,7 @@
         "vuepress-theme-plume": "1.0.0-rc.220",
       },
       "optionalDependencies": {
-        "@rollup/rollup-linux-x64-gnu": "^4.70.1",
+        "@rollup/rollup-linux-x64-gnu": "^4.70.2",
         "sass-embedded-linux-x64": "latest",
       },
     },
@@ -214,7 +214,7 @@
 
     "@rolldown/pluginutils": ["@rolldown/pluginutils@1.1.1", "", {}, "sha512-glFIJDvLNDtJhT9qrMFWLPbvS+skxgt4L0K8Ei2YtnhPysAJnsI7nyxSJxKj4ADeKX0OLjC4ntRkwpLOoS3rwA=="],
 
-    "@rollup/rollup-linux-x64-gnu": ["@rollup/rollup-linux-x64-gnu@4.70.1", "", { "os": "linux", "cpu": "x64", "libc": "glibc" }, "sha512-4mCojUvhNFH2gs9JFCYz9kg572HR/WdKuiEMgRdgXsybencFq/mnEwiQYSwN6o/J2Zu6Z1cojTlaQuqxnFTnlw=="],
+    "@rollup/rollup-linux-x64-gnu": ["@rollup/rollup-linux-x64-gnu@4.70.2", "", { "os": "linux", "cpu": "x64", "libc": "glibc" }, "sha512-CSinGpzV571qR8QVGzfWCcI2HTuy6iIA/xyJslHbaG10Cv4nD7aGklxLwJNozEmE6kxe2zPsKp1MC2HTW73meA=="],
 
     "@scarf/scarf": ["@scarf/scarf@1.4.0", "", { "hasInstallScript": true }, "sha512-xxeapPiUXdZAE3che6f3xogoJPeZgig6omHEy1rIY5WVsB3H2BHNnZH+gHG6x91SCWyQCzWGsuL2Hh3ClO5/qQ=="],
 
@@ -830,7 +830,7 @@
 
     "longest-streak": ["longest-streak@3.1.0", "", {}, "sha512-9Ri+o0JYgehTaVBBDoMqIl8GXtbWg711O3srftcHhZ0dqnETqLaoIK0x17fUw9rFSlK/0NlsKe0Ahhyl5pXE2g=="],
 
-    "lru-cache": ["lru-cache@11.5.4", "", {}, "sha512-B8nJCTi8JuSaDBg0tBdnImV6j5O2CXaqKfdj24ZTCFbyivN8KZ2Z+RL3aHjwJAfLutD9cNnObG4SIgW4gMufiw=="],
+    "lru-cache": ["lru-cache@11.6.0", "", {}, "sha512-YkzBl7mf6lJnQyG73hQg/cP4ScPVne3glI5MWlBRdHawpugolNHSQE6hQQ98JhSLldiMpC0JC38DUgZsKqXrDQ=="],
 
     "magic-string": ["magic-string@1.4.5", "", { "dependencies": { "@jridgewell/sourcemap-codec": "^1.6.0" } }, "sha512-oLLC2+YvQUfAa+vxoufE/yc1icb87M9iXIRqAoR/2EhE/8cb3SF/+Gi0c2By1B+5Vz2e2vQtUvHiu1+63Znh+w=="],
 
