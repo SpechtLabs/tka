@@ -33,14 +33,14 @@
     "http-server": "^14.1.1",
     "sass-embedded": "^1.109.0",
     "typescript": "^6.0.3",
-    "vue": "^3.5.47",
+    "vue": "^3.5.48",
     "vuepress": "2.0.0-rc.33",
     "vuepress-theme-plume": "1.0.0-rc.221"
   },
   "dependencies": {
     "@spechtlabs/docs-kit": "github:SpechtLabs/docs-kit#v0.1.2",
     "@vue/component-compiler-utils": "^3.3.0",
-    "lru-cache": "^11.6.0",
+    "lru-cache": "^11.6.2",
     "markdown-it-emoji": "^3.1.0",
     "mermaid": "^12.4.1",
     "vue-template-compiler": "^2.7.16"
