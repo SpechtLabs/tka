@@ -49,7 +49,7 @@ kubectl = "1.38.0"
 # Documentation website (docs/): VuePress builds under bun, and markdownlint-cli2
 # is the same version the docs workflow runs. markdownlint-cli2 is an npm
 # package, which mise installs with node.
-bun = "1.4.5"
+bun = "1.5.0"
 node = "24.24.0"
 markdownlint-cli2 = "0.25.0"
 [tasks.build]
