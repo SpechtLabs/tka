@@ -84,6 +84,9 @@ jobs:
           # Contributors sections
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
+      - name: Open every page in Chrome
+        run: mise run docs-check
+
       - name: Upload Artifacts
         # Only the deploy jobs consume this, and they run on
         # push/dispatch/schedule.
