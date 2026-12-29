@@ -3,9 +3,12 @@ name: Pull Request Hygiene
 # release-please derives the next version and the changelog from commit titles,
 # and squash-merges take the PR title. An unconventional title is therefore a
 # silently wrong release, which is what this check prevents.
-
+#
+# It runs on pull_request, because GitHub refuses to start this workflow on
+# pull_request_target. A pull request from a fork gets a read-only token there,
+# so its title is still checked, but the comment and the labels are left out.
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, reopened, edited, synchronize]
 
 env:
@@ -30,7 +33,7 @@ jobs:
       # When the previous step fails the job would stop; always() lets it post
       # the error message as a comment.
       - uses: marocchino/sticky-pull-request-comment@c3e6139e1aa911ef0265c0fbefdcf036f68acdfe # v4.0.2
-        if: always() && (steps.lint_pr_title.outputs.error_message != null)
+        if: always() && !github.event.pull_request.head.repo.fork && (steps.lint_pr_title.outputs.error_message != null)
         with:
           header: pr-title-lint-error
           message: |
@@ -47,7 +50,7 @@ jobs:
 
       # Delete the previous comment once the title is fixed.
       - uses: marocchino/sticky-pull-request-comment@c3e6139e1aa911ef0265c0fbefdcf036f68acdfe # v4.0.2
-        if: ${{ steps.lint_pr_title.outputs.error_message == null }}
+        if: ${{ !github.event.pull_request.head.repo.fork && steps.lint_pr_title.outputs.error_message == null }}
         with:
           header: pr-title-lint-error
           delete: true
@@ -57,8 +60,7 @@ jobs:
   # This runs release-please's own parser over the message the merge will
   # create; .github/commit-lint/check.ts explains the failure it catches.
   #
-  # pull_request_target checks out the base branch, so the script that runs is
-  # main's; the PR only supplies the title and body, as data in env.
+  # The title and the body come in as data, through env.
   commit-message:
     name: Validate squash commit message
     runs-on: ubuntu-latest
@@ -89,6 +91,7 @@ jobs:
 
   labeler:
     name: Label PR
+    if: ${{ !github.event.pull_request.head.repo.fork }}
     runs-on: ubuntu-latest
     permissions:
       contents: read
