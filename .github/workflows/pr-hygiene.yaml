@@ -14,7 +14,7 @@ on:
 env:
   # mise itself, pinned; go.yaml explains why.
   # renovate: datasource=github-releases depName=jdx/mise extractVersion=^v(?<version>.+)$
-  MISE_VERSION: 2026.12.20
+  MISE_VERSION: 2026.12.21
 
 jobs:
   pr-title:
